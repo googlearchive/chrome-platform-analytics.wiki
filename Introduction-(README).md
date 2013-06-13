@@ -41,7 +41,7 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
         });
 
 ### Configuring your app
-Then add the following to the permissions block of your manifest.json file:
+The library needs permission to communicate with Google Analytics. You can do this by adding the following to your manifest.json file:
 
     "permissions": [
       "https://www.google-analytics.com/",
