@@ -3,7 +3,7 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
 ## Features
 
 * Familiar to existing Google Analytics users.
-* Provides an "app-centric" model different from the web-centric official javascript GA libraries.
+* Provides an "app-centric" model appropriate to Chrome Apps (and different from the web-centric approach of the official GA Javascript libraries.)
 * Provides support for both Closure and Traditional Javascript projects.
 
 ## Requirements
