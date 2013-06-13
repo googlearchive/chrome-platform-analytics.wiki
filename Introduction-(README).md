@@ -1,4 +1,4 @@
-Chrome Platform Analytics is a javascript library supporting the use of Google Analytics (GA) from Chrome Platform Application (and Extensions).
+Chrome Platform Analytics is a Javascript library supporting the use of Google Analytics (GA) from Chrome Platform Application (and Extensions).
 
 Features
 * Familiar to existing Google Analytics users.
