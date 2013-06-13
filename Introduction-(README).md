@@ -7,20 +7,24 @@ Features
 
 Requirements
 * Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy).
-* A tacking id for an APP style Google Analytics profile.
+* A tracking id for an APP style Google Analytics profile.
 
 Example:
-`
-  // if you're using the closure compiler...
-  goog.require('analytics.getService');
-  var service = analytics.getService('ice_cream_app');
-  tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
 
-  // Send an AppView hit each time a new screen/view is shown/loaded in your app.
-  tracker.sendAppView('MainView');
+    // if you're using the closure compiler...
+    goog.require('analytics.getService');
+    var service = analytics.getService('ice_cream_app');
+    tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
 
-  // if you want to report an event.
-  tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
-`
+    // Send an AppView hit each time a new screen/view is shown/loaded in your app.
+    tracker.sendAppView('MainView');
 
-MORE TO COME.
+    // if you want to report an event.
+    tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
+
+Then add the following to the permissions block of your manifest.json file:
+
+    "permissions": [
+      "https://www.google-analytics.com/",
+      "storage"
+    ],
