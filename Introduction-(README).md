@@ -5,6 +5,22 @@ Features
 * Provides an "app-centric" model different from the web-centric official javascript GA libraries.
 * Provides support for both Closure and Traditional Javascript projects.
 
-Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy).
+Requirements
+* Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy).
+* A tacking id for an APP style Google Analytics profile.
+
+Example:
+`
+  // if you're using the closure compiler...
+  goog.require('analytics.getService');
+  var service = analytics.getService('ice_cream_app');
+  tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
+
+  // Send an AppView hit each time a new screen/view is shown/loaded in your app.
+  tracker.sendAppView('MainView');
+
+  // if you want to report an event.
+  tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
+`
 
 MORE TO COME.
