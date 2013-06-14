@@ -18,21 +18,34 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
 
     // if you're using the closure compiler...
     goog.require('analytics.getService');
+
+    // You'll usually only ever have to create one service instance.
     var service = analytics.getService('ice_cream_app');
-    tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
+
+    // You can create as many trackers as you want. Each tracker has its own state
+    // independent of other tracker instances.
+    var tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
 
 ### Track app view changes
 
-    // Send an AppView hit each time a new screen/view is shown/loaded in your app.
+    // When starting your app, or changing "places" in your app, you should always
+    // send an AppView hit. AppView information appears in the "Realtime" reporting
+    // section in the Google Analytics dashboard for your property.
     tracker.sendAppView('MainView');
 
 ### Track events
 
-    // if you want to report an event.
+    // Track user actions using an Event. Events have an optional
+    // numeric value that is averaged together by Google Analytics.
     tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
 
 ### Support opt-in/opt-out
 
+    // In order to use this Google Analytics (and therefore this library)
+    // you *must* allow the user to opt-out of tracking. This can be done
+    // at runtime using the `setTrackingPermitted(boolean)`. Passing false
+    // to this method will disable reporting of information to Google Analytics.
+    // This will be persisted across app sessions.
     service.getConfig().addCallback(
         function(config) {
           var permitted = myApp.askUser('Allow anonymous usage tracking.');
