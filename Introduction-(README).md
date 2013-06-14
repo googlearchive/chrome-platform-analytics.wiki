@@ -44,10 +44,11 @@ In order to use this Google Analytics (and therefore this library) you *must* al
 
     service.getConfig().addCallback(
         function(config) {
-          var permitted = myApp.askUser('Allow anonymous usage tracking.');
+          var permitted = myApp.askUser('Allow anonymous usage tracking?');
           config.setTrackingPermitted(permitted);
           // Once this is done, the library will automatically stop
-          // sending information to Google Analytics and persist the state.
+          // sending information to Google Analytics and will persist this
+          // behavior automatically.
         });
 
 ### Configuring your app
