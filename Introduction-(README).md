@@ -28,7 +28,7 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
 
 ### Track app view changes
 
-When starting your app, or changing "places" in your app, you should always send an AppView hit. AppView information appears in the "Realtime" reporting section in the Google Analytics dashboard for your property.
+When starting your app, or changing "places" in your app, you should always send an AppView hit. AppView information appears in the "Real-Time" reporting section in Google Analytics reporting for your property.
 
     tracker.sendAppView('MainView');
 
