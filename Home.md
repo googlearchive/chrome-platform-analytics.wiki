@@ -1,0 +1,60 @@
+Chrome Platform Analytics is a Javascript library supporting the use of Google Analytics (GA) from Chrome Platform Application (and Extensions).
+
+## Features
+
+* Familiar to existing Google Analytics users.
+* Provides an "app-centric" model appropriate to Chrome Apps (and different from the web-centric approach of the official GA Javascript libraries.)
+* Provides support for both Closure and Traditional Javascript projects.
+* Library level support for opt-out makes it easy to disable tracking in your app.
+
+## Requirements
+
+* Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy). Notably you must permit your users to opt-out of analytics tracking (see example below).
+* A new Google Analytics app property and profile. [Details](https://support.google.com/analytics/answer/2614741?hl=``en)
+
+## Examples
+
+### Initialize service objects
+
+    // If you're using the closure compiler...
+    goog.require('analytics.getService');
+
+    // You'll usually only ever have to create one service instance.
+    var service = analytics.getService('ice_cream_app');
+
+    // You can create as many trackers as you want. Each tracker has its own state
+    // independent of other tracker instances.
+    var tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
+
+### Track app view changes
+
+When starting your app, or changing "places" in your app, you should always send an AppView hit. AppView information appears in the "Real-Time" reporting section in Google Analytics reporting for your property.
+
+    tracker.sendAppView('MainView');
+
+### Track events
+
+Track user actions using an Event. Events have an optional numeric value that is averaged together by Google Analytics.
+
+    tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
+
+### Support opt-in/opt-out
+
+In order to use this Google Analytics (and therefore this library) you *must* allow the user to opt-out of tracking. This can be done at runtime using the `setTrackingPermitted(boolean)`. Passing false to this method will disable reporting of information to Google Analytics. This will be persisted across app sessions.
+
+    service.getConfig().addCallback(
+        function(config) {
+          var permitted = myApp.askUser('Allow anonymous usage tracking?');
+          config.setTrackingPermitted(permitted);
+          // Once this is done, the library will automatically stop
+          // sending information to Google Analytics and will persist this
+          // behavior automatically.
+        });
+
+### Configuring your app
+The library needs permission to communicate with Google Analytics. You can do this by adding the following to your manifest.json file:
+
+    "permissions": [
+      "https://www.google-analytics.com/",
+      "storage"
+    ],
