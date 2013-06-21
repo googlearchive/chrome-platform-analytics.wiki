@@ -14,7 +14,7 @@ Example:
         function(config) {
           var permitted = myApp.askUser('Allow anonymous usage tracking?');
           config.setTrackingPermitted(permitted);
-          // Once this is done, the library will automatically stop
+          // If "permitted" is false the library will automatically stop
           // sending information to Google Analytics and will persist this
           // behavior automatically.
         });
