@@ -39,7 +39,7 @@ Track user actions using an Event. Events have an optional numeric value that is
 
     tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
 
-### Support opt-in/opt-out
+### Add privacy support (aka "opt-out")
 
 In order to use this Google Analytics (and therefore this library) you *must* allow the user to opt-out of tracking. This can be done at runtime using the `setTrackingPermitted(boolean)`. Passing false to this method will disable reporting of information to Google Analytics. This will be persisted across app sessions.
 
