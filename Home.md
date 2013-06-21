@@ -52,7 +52,7 @@ In order to use this Google Analytics (and therefore this library) you *must* al
           // behavior automatically.
         });
 
-See [Respecting-User-Privacy] for more information on this topic.
+See [Respecting-User-Privacy](Respecting-User-Privacy) for more information on this topic.
 
 ### Configuring your app
 The library needs permission to communicate with Google Analytics. You can do this by adding the following to your manifest.json file:
