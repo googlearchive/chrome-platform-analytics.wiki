@@ -5,12 +5,13 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
 * Familiar to existing Google Analytics users.
 * Provides an "app-centric" model appropriate to Chrome Apps (and different from the web-centric approach of the official GA Javascript libraries.)
 * Provides support for both Closure and Traditional Javascript projects.
-* Library level support for opt-out makes it easy to disable tracking in your app.
+* Library level support for opt-out makes it easy to build privacy friendly apps.
+* Network aware. Doesn't cause network errors when a user's device is offline.
 
 ## Requirements
 
 * Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy). Notably you must permit your users to opt-out of analytics tracking (see example below).
-* A new Google Analytics app property and profile. [Details](https://support.google.com/analytics/answer/2614741?hl=``en)
+* A Google Analytics app tracking property. [Details](https://support.google.com/analytics/answer/2614741?hl=``en)
 
 ## Examples
 
