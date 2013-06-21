@@ -4,6 +4,19 @@ Use of the Chrome Platform Analytics library has privacy implications for users 
 1. Obtaining consent from your end users, or providing them with the ability to opt-out of tracking.
 1. Not uploading personally identifying information.
 
-The Chrome Platform Analytics library provides support for runtime opt-out from tracking. That means you can implement tracking in your code, then invoke a single method `config.setTrackingPermitted(boolean)` to opt a user in or out of tracking. This means you don't need to pepper your code with conditions to block tracking when a user is opted out.
+In order to facilitate compliance with the Google Analytics policies this library provides built-in support to disable usage tracking. That support is both persistent (automatically remembers state in local storage) and dynamic (the library honors the setting automatically so you don't have to implement this manually). Tracking can be enabled or disabled using `config.setTrackingPermitted(boolean)`.
 
-EXAMPLES:
+The library does not provide a user interface. Your application must do this. See the demon applications included in this repository for examples of how you might implement this.
+
+Example:
+
+    service.getConfig().addCallback(
+        function(config) {
+          var permitted = myApp.askUser('Allow anonymous usage tracking?');
+          config.setTrackingPermitted(permitted);
+          // Once this is done, the library will automatically stop
+          // sending information to Google Analytics and will persist this
+          // behavior automatically.
+        });
+
+Note that the underlying storage mechanisms used to persist this setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the demo applications for an example of how you accommodate this in your code.
