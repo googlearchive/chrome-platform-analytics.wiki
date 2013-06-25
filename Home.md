@@ -66,7 +66,8 @@ In order to use this Google Analytics (and therefore this library) you *must* al
 See [[Respecting-User-Privacy]] for more information on this topic.
 
 ### Configuring your app
-The library needs permission to communicate with Google Analytics. You can do this by adding the following to your manifest.json file:
+
+The library needs permission to communicate with Google Analytics. This permission must be listed in your Chrome App's Manifest file. E.g.
 
     "permissions": [
       "https://www.google-analytics.com/",
