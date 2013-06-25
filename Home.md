@@ -1,4 +1,4 @@
-Chrome Platform Analytics is a Javascript library supporting the use of Google Analytics (GA) from Chrome Platform Application (and Extensions).
+Chrome Platform Analytics (CPA) is a Javascript library supporting the use of Google Analytics (GA) from Chrome Platform Application (and Extensions).
 
 ## Features
 
@@ -7,6 +7,16 @@ Chrome Platform Analytics is a Javascript library supporting the use of Google A
 * Provides support for both Closure and Traditional Javascript projects.
 * Library level support for opt-out makes it easy to build privacy friendly apps.
 * Network aware. Doesn't cause network errors when a user's device is offline.
+
+## Approach
+
+In general the Chrome Platform Analytics library follows the model established by well known Google Analytics tracking libraries:
+
+* [GA analytics.js library](https://developers.google.com/analytics/devguides/collection/analyticsjs/)
+* [GA ga.js library ](https://developers.google.com/analytics/devguides/collection/gajs/)
+* and to a lesser extent the [GA Android SDK](https://developers.google.com/analytics/devguides/collection/android/v2/).
+
+Many of the  features you're familiar with in those libraries are available in this library. CPA also provides some methods for specific types of hits, such as "event" and "appView". Whenever possible we recommend you use these logical API methods as they provide input validation, and promote improved readability in your code.
 
 ## Requirements
 
