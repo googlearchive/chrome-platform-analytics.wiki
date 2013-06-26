@@ -26,7 +26,12 @@ Many of the  features you're familiar with in those libraries are available in t
 
 ## API Documentation
 
-API docs are short and sweet. Start with the ["analytics" namespace](http://googlechrome.github.io/chrome-platform-analytics/namespace_analytics.html).
+API docs are short and sweet.
+
+* [(namespace) analytics](http://googlechrome.github.io/chrome-platform-analytics/namespace_analytics.html) - Start here.
+* [analytics.GoogleAnalytics](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_GoogleAnalytics.html)
+* [analytics.Tracker](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Tracker.html)
+* [analytics.Config](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html)
 
 ## Examples
 
