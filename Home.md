@@ -20,7 +20,7 @@ Many of the  features you're familiar with in those libraries are available in t
 
 ## Requirements
 
-* Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy). Notably you must permit your users to opt-out of analytics tracking (Don't worry, the library makes this easy. See an [example](https://github.com/GoogleChrome/chrome-platform-analytics/wiki#add-privacy-support-aka-opt-out) below).
+* Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy). Notably you must permit your users to opt-out of analytics tracking.
 * A Google Analytics app tracking property. [Details](https://support.google.com/analytics/answer/2614741?hl=``en)
 * Knowledge of how to use Google Analytics. https://developers.google.com/analytics/devguides/collection/protocol/v1/
 
