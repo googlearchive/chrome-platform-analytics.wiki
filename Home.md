@@ -24,6 +24,10 @@ Many of the  features you're familiar with in those libraries are available in t
 * A Google Analytics app tracking property. [Details](https://support.google.com/analytics/answer/2614741?hl=``en)
 * Knowledge of how to use Google Analytics. https://developers.google.com/analytics/devguides/collection/protocol/v1/
 
+## API Documentation
+
+API docs are short and sweet and available at http://googlechrome.github.io/chrome-platform-analytics/
+
 ## Examples
 
 ### Initialize service objects
