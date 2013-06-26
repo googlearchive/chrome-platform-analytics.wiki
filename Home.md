@@ -26,7 +26,7 @@ Many of the  features you're familiar with in those libraries are available in t
 
 ## API Documentation
 
-API docs are short and sweet and available at http://googlechrome.github.io/chrome-platform-analytics/
+API docs are short and sweet and available at http://googlechrome.github.io/chrome-platform-analytics/namespace_analytics.html
 
 ## Examples
 
