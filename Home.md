@@ -53,7 +53,7 @@ When starting your app, or changing "places" in your app, you should always send
 
 ### Track events
 
-Track user actions using an Event. Events have an optional numeric value that is averaged together by Google Analytics.
+Track user actions using an [Event](https://support.google.com/analytics/answer/1033068). Events have an optional numeric value that is averaged together by Google Analytics.
 
     tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
 
