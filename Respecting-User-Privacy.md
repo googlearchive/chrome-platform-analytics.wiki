@@ -4,9 +4,9 @@ Use of the Chrome Platform Analytics library has privacy implications for users 
 1. Obtaining consent from your end users, or providing them with the ability to opt-out of tracking.
 1. Not uploading personally identifying information.
 
-In order to facilitate compliance with the Google Analytics policies this library provides built-in support to disable usage tracking. That support is both persistent (automatically remembers state in local storage) and dynamic (the library honors the setting automatically so you don't have to implement this manually). Tracking can be enabled or disabled using `config.setTrackingPermitted(boolean)`.
+In order to facilitate compliance with the Google Analytics policies this library provides built-in support to disable usage tracking. That support is both persistent (automatically remembers state in local storage) and dynamic (the library honors the setting automatically so you don't have to implement this manually). Tracking can be enabled or disabled using the `setTrackingPermitted(boolean)` method of [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html).
 
-The library does not provide a user interface. Your application must do this. See the demon applications included in this repository for examples of how you might implement this.
+The library does not provide a user interface. Your application must do this. See the [example applications](https://github.com/GoogleChrome/chrome-platform-analytics/tree/master/src/example) included in this repository for examples of how you might implement this.
 
 Example:
 
@@ -19,4 +19,4 @@ Example:
           // behavior automatically.
         });
 
-Note that the underlying storage mechanisms used to persist this setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the demo applications for an example of how you accommodate this in your code.
+Note that the underlying storage mechanism used to persist this setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the demo applications for an example of how to accommodate this in your code.
