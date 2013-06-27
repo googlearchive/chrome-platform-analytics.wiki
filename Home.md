@@ -80,3 +80,7 @@ The library needs permission to communicate with Google Analytics. This permissi
       "https://www.google-analytics.com/",
       "storage"
     ],
+
+If you are using the [Closure tools](https://developers.google.com/closure/), compile the Analytics code into your app the same way you compile in the Closure library or any other third-party Closure-style libraries. If not, include `google-analytics-bundle.js` in your app:
+
+    <script src="google-analytics-bundle.js"></script>
