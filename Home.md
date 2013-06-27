@@ -59,7 +59,7 @@ Track user actions using an [Event](https://support.google.com/analytics/answer/
 
 ### Add privacy support (aka "opt-out")
 
-In order to use this Google Analytics (and therefore this library) you *must* allow the user to opt-out of tracking. This can be done using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method will disable reporting of information to Google Analytics. This will be persisted across app sessions.
+In order to use Google Analytics (and therefore this library) you *must* allow the user to opt-out of tracking. This can be done using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method will disable reporting of information to Google Analytics. This will be persisted across app sessions.
 
     service.getConfig().addCallback(
         function(config) {
