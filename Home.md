@@ -74,7 +74,7 @@ See [[Respecting-User-Privacy]] for more information on this topic.
 
 ### Configuring your app
 
-The library needs permission to communicate with Google Analytics. This permission must be listed in your Chrome App's Manifest file. E.g.
+The library needs permission to communicate with Google Analytics. This permission must be listed in your Chrome App's Manifest file. The `storage` permission is also required because user-specific settings are stored using Chrome's storage API.
 
     "permissions": [
       "https://www.google-analytics.com/",
