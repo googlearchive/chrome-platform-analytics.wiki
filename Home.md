@@ -3,7 +3,7 @@ Chrome Platform Analytics (CPA) is a Javascript library supporting the use of Go
 ## Features
 
 * Familiar to existing Google Analytics users.
-* Provides an "app-centric" model appropriate to Chrome Apps (different from the web-centric official GA Javascript libraries.)
+* Provides an "app-centric" model appropriate to Chrome Platform Apps & Extensions (different from the web-centric official GA Javascript libraries.)
 * Provides support for both Closure and Traditional Javascript projects.
 * Library level support for opt-out makes it easy to build privacy-friendly apps.
 * Network aware. Doesn't cause network errors when a user's device is offline.
