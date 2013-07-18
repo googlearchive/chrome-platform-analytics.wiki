@@ -1,4 +1,4 @@
-Chrome Platform Analytics (CPA) is a JavaScript library that lets you use of Google Analytics (GA) from Chrome Platform Apps and Extensions.
+Chrome Platform Analytics (CPA) is a JavaScript library that lets you use Google Analytics (GA) in Chrome Platform Apps and Extensions.
 
 ## Features
 
