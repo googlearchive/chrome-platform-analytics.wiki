@@ -8,7 +8,9 @@ In order to facilitate compliance with these policies, the CPA library provides 
 
 To enable or disable tracking, use the `setTrackingPermitted(boolean)` method of [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html).
 
-The CPA library does not provide a user interface for the tracking permission&nbsp;&ndash; your application must do this. See the [example applications](https://github.com/GoogleChrome/chrome-platform-analytics/tree/master/src/example) included in this repository for examples of how you might implement a user interface for this setting.
+Notes:
+
+* The CPA library does not provide a user interface for the tracking permission setting&nbsp;&ndash; your application must do that. See the [example applications](/tree/master/src/example) included in this repository for examples of how you might implement a user interface for this setting.
 
 Example:
 
