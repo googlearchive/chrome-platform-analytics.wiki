@@ -4,7 +4,7 @@ The Chrome Platform Analytics (CPA) library lets you collect information about u
 * obtaining consent from users or giving them with the option to opt-out of tracking; and
 * not uploading personally identifying information to Google Analytics.
 
-In order to facilitate compliance with these policies, the CPA library provides built-in support to disable tracking. This support is implemented through a permission setting that is is both persistent (the state is stored in local storage) and dynamic (the CPA library honors the setting automatically so you don't have to implement an opt-out feature manually).
+In order to facilitate compliance with these policies, the CPA library provides built-in support to disable tracking. This support is implemented through a permission setting that is both persistent (the state of the setting is stored in local storage) and dynamic (the CPA library honors the setting automatically so you don't have to implement an opt-out feature manually).
 
 To enable or disable tracking, use the `setTrackingPermitted(boolean)` method of [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html).
 
@@ -23,4 +23,4 @@ Notes:
               // behavior automatically.
             });
 
-* The storage mechanism used to persist the tracking permission setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the example applications for an example of how to accommodate this in your code.
+* The storage mechanism used to persist the tracking permission setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the example applications for how to accommodate this in your code.
