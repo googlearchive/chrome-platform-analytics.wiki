@@ -23,4 +23,4 @@ Notes:
               // behavior automatically.
             });
 
-* The storage mechanism used to persist the tracking permission setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the example applications for how to accommodate this in your code.
+* The storage mechanism used to persist the tracking permission setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the example applications for an illustration of how to accommodate this in your code.
