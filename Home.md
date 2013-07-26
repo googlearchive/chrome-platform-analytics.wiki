@@ -1,4 +1,4 @@
-Chrome Platform Analytics (CPA) is a JavaScript library that lets you use [Google Analytics](http://www.google.com/analytics/index.html) to measure user interactions in Chrome [Platform&nbsp;Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
+Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use [Google Analytics](http://www.google.com/analytics/index.html) to measure user interactions in Chrome [Platform&nbsp;Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
 
 * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#overview">Overview</a>
   * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#features">Features</a>
@@ -18,13 +18,14 @@ The [Google Analytics Platform](https://developers.google.com/analytics/devguide
 
 ### Features
 
-Google Analytics users will find the Chrome Platform Analytics library very familiar. In addition, the CPA library:
+Google Analytics users will find the Chrome Platform Analytics library very familiar.
 
-* uses an "app-centric" model that is better suited for Chrome Platform Apps & Extensions than the web-centric official Google Analytics JavaScript libraries;
+In addition, the CPA library:
+
+* uses an "app-centric" model that is better suited for Chrome Platform Apps and Extensions than the web-centric official Google Analytics JavaScript libraries;
 * provides support for both Closure-based and traditional JavaScript projects;
-* provides library-level support for opt-out, which makes it easy to build privacy-friendly apps; and
-* works when a user's device is offline (the library is network-aware and does not cause errors when the network is unavailable)
-
+* makes it easy to build privacy-friendly apps by providing library-level support for user opt-out; and
+* works when user devices are offline (the library is network-aware and does not cause errors when the network is unavailable).
 
 ### Approach
 
@@ -34,14 +35,14 @@ The Chrome Platform Analytics library generally follows the model established by
 * the [ga.js](https://developers.google.com/analytics/devguides/collection/gajs/) library,
 * and to a lesser extent the [GA Android SDK](https://developers.google.com/analytics/devguides/collection/android/v2/).
 
-Many of the  features you're familiar with in the above libraries are available in the CPA library. The CPA library also provides methods for specific types of hits, such as "event" and "appView". Whenever possible we recommend you use these logical API methods, as they provide input validation and promote improved readability in your code.
+Many of the  features you're familiar with in the above libraries are available in the CPA library. The CPA library also provides methods for specific types of hits, such as "event" and "appView". You should use these logical API methods when possible&nbsp;&ndash; they provide input validation and promote improved readability in your code.
 
 ## Prerequisites
 
 Before you use the Chrome Platform Analytics library, you should:
 
 * know [how to use Google Analytics]( https://developers.google.com/analytics/devguides/collection/protocol/v1/);
-* be familiar with the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy) (you must adhere to these plolicies; most notably you must permit your users to opt out of analytics tracking); and
+* be familiar with the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy) (you must adhere to these policies&nbsp;&ndash; most importantly you must permit users to opt out of analytics tracking); and
 * get a Google Analytics ["App" tracking property](https://support.google.com/analytics/answer/2614741?).
 
 ## API Reference
