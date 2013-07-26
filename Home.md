@@ -11,7 +11,7 @@ Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use
   * [Track app view changes](wiki#track-app-view-changes)
   * [Track events](wiki#track-events)
   * [Add privacy support (aka "opt-out")](wiki#add-privacy-support-aka-opt-out)
-* [Samples](wiki#samples)
+* [Examples](wiki#examples)
 
 ## Overview
 
@@ -112,6 +112,6 @@ In order to use Google Analytics (and therefore the CPA library) you *must* give
 
 See [Respecting User Privacy](wiki/Respecting-User-Privacy) for more information on this topic.
 
-## Samples
+## Examples
 
-For an illustration of how to use the Chrome Platform Analytics library, see the [example applications](/GoogleChrome/chrome-platform-analytics/tree/master/src/example).
+For an illustration of how to use the Chrome Platform Analytics library to measure user interactions, see the [example applications](/GoogleChrome/chrome-platform-analytics/tree/master/src/example).
