@@ -2,7 +2,7 @@ Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use
 
 [Overview](wiki#overview)
 
-* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#overview">Overview</a>
+* [Overview](wiki#overview)
   * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#features">Features</a>
   * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#approach">Approach</a>
 * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#prerequisites">Prerequisites</a>
