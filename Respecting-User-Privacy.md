@@ -1,4 +1,4 @@
-The Chrome Platform Analytics (CPA) library lets you collect information about user interactions with your application and send that information to Google Analytics servers. This obviously has privacy implications for your users. In order to use the CPA library you must abide by [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy), which address issues such as:
+The Chrome Platform Analytics (CPA) library lets you collect information about user interactions with your application and send that information to Google Analytics servers. This has privacy implications for your users. In order to use the CPA library you must abide by [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy), which address issues such as:
 
 * notifying users about your tracking practices;
 * obtaining consent from users, or providing them with the option to opt-out of tracking; and
