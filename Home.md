@@ -1,25 +1,16 @@
 Chrome Platform Analytics (CPA) is a JavaScript library that lets you use [Google Analytics](http://www.google.com/analytics/index.html) to measure user interactions in Chrome [Platform&nbsp;Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
 
-[overview](wiki-home#overview)
-<ul style="margin-top: -3em;">
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#overview">Overview</a>
-<ul>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#features">Features</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#approach">Approach</a></li>
-</ul>
-</li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#prerequisites">Prerequisites</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#api-reference-documentation">API Reference</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#how-to">How-To</a>
-<ul>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#configure-your-app">Configure your app</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#initialize-service-objects">Initialize service objects</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-app-view-changes">Track app view changes</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-events">Track events</a></li>
-<li><a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#add-privacy-support-aka-opt-out">Add privacy support (aka "opt-out")</a></li>
-</ul>
-</li>
-</ul>
+* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#overview">Overview</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#features">Features</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#approach">Approach</a>
+* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#prerequisites">Prerequisites</a>
+* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#api-reference-documentation">API Reference</a>
+* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#how-to">How-To</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#configure-your-app">Configure your app</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#initialize-service-objects">Initialize service objects</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-app-view-changes">Track app view changes</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-events">Track events</a>
+  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#add-privacy-support-aka-opt-out">Add privacy support (aka "opt-out")</a>
 
 ## Overview
 
