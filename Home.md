@@ -6,9 +6,7 @@ The [Google Analytics Platform](https://developers.google.com/analytics/devguide
 
 ### Features
 
-Google Analytics users will find the Chrome Platform Analytics library very familiar. The library 
-
-The Chrome Platform Analytics library will be familiar to current users of Google Analytics, and provides 
+Google Analytics users will find the Chrome Platform Analytics library very familiar. The library also:
 
 * Familiar to existing Google Analytics users
 * Provides an "app-centric" model appropriate for Chrome Platform Apps & Extensions (different from the web-centric official GA JavaScript libraries)
