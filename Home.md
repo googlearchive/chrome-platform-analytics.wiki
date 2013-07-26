@@ -18,10 +18,9 @@ The [Google Analytics Platform](https://developers.google.com/analytics/devguide
 
 ### Features
 
-Users of Google Analytics will find the Chrome Platform Analytics (CPA) library very familiar.
+The Chrome Platform Analytics (CPA) library:
 
-In addition, the CPA library:
-
+* follows the basic usage pattern of Google Analytics and will feel familiar to existing users of Google Analytics;
 * uses an "app-centric" model that is better suited for Chrome Platform Apps and Extensions than the web-centric official Google Analytics JavaScript libraries;
 * provides support for both Closure-based and traditional JavaScript projects;
 * makes it easy to build privacy-friendly apps by providing library-level support for user opt-out; and
