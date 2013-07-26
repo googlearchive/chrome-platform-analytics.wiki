@@ -10,7 +10,7 @@ To enable or disable tracking, use the `setTrackingPermitted(boolean)` method of
 
 Notes:
 
-* The CPA library does not provide a user interface for the tracking permission setting&nbsp;&ndash; your application must do that. See the [example applications](/tree/master/src/example) included in this repository for examples of how you might implement a user interface for this setting.
+* The CPA library does not provide a user interface for the tracking permission setting&nbsp;&ndash; your application must do that. See the [example applications](/chrome-platform-analytics/tree/master/src/example) included in this repository for examples of how you might implement a user interface for this setting.
 
 Example:
 
