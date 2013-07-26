@@ -12,15 +12,15 @@ Notes:
 
 * The CPA library does not provide a user interface for the tracking permission setting&nbsp;&ndash; your application must do that. See the [example applications](/GoogleChrome/chrome-platform-analytics/tree/master/src/example) included in this repository for examples of how you might implement a user interface for this setting.
 
-Example:
+    Example:
 
-    service.getConfig().addCallback(
-        function(config) {
-          var permitted = myApp.askUser('Allow anonymous usage tracking?');
-          config.setTrackingPermitted(permitted);
-          // If "permitted" is false the library will automatically stop
-          // sending information to Google Analytics and will persist this
-          // behavior automatically.
-        });
+        service.getConfig().addCallback(
+            function(config) {
+              var permitted = myApp.askUser('Allow anonymous usage tracking?');
+              config.setTrackingPermitted(permitted);
+              // If "permitted" is false the library will automatically stop
+              // sending information to Google Analytics and will persist this
+              // behavior automatically.
+            });
 
-Note that the underlying storage mechanism used to persist this setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the demo applications for an example of how to accommodate this in your code.
+* The underlying storage mechanism used to persist the tracking permission setting is only accessible asynchronously. For this reason access to the representative `analytics.Config` object is asynchronous as well. See the demo applications for an example of how to accommodate this in your code.
