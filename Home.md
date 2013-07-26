@@ -61,7 +61,7 @@ Before you use the Chrome Platform Analytics library, you should:
 
 ### Configure your app
 
-* The permissions in your app's manifest file, manifest.json, must include permission to communicate with Google Analytics, and also `storage` permission (required because user-specific settings are stored using Chrome's storage API).
+* The permissions in your app's manifest file, `manifest.json`, must include permission to communicate with Google Analytics, and also `storage` permission (required because user-specific settings are stored using Chrome's storage API).
 
         "permissions": [
           "https://www.google-analytics.com/",
