@@ -1,6 +1,14 @@
-Chrome Platform Analytics (CPA) is a JavaScript library that lets you use [Google Analytics](http://www.google.com/analytics/) (GA) to measure user interactions in Chrome [Platform Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
+Chrome Platform Analytics (CPA) is a JavaScript library that lets you use [Google Analytics](http://www.google.com/analytics/index.html) to measure user interactions in Chrome [Platform&nbsp;Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
 
-## Features
+## Overview
+
+The [Google Analytics Platform](https://developers.google.com/analytics/devguides/platform/) lets you measure user interactions with your business across various devices and environments. The platform provides resources to collect, store, process, and report on user interactions. Chrome Platform Analytics (CPA) is a client library that lets you collect user interactions in Chrome Platform Apps (also known as Packaged Apps) and Extensions, and send them to the Google Analytics Platform.
+
+### Features
+
+Google Analytics users will find the Chrome Platform Analytics library very familiar. The library 
+
+The Chrome Platform Analytics library will be familiar to current users of Google Analytics, and provides 
 
 * Familiar to existing Google Analytics users
 * Provides an "app-centric" model appropriate for Chrome Platform Apps & Extensions (different from the web-centric official GA JavaScript libraries)
@@ -8,30 +16,45 @@ Chrome Platform Analytics (CPA) is a JavaScript library that lets you use [Googl
 * Library level support for opt-out makes it easy to build privacy-friendly apps
 * Network aware (does not cause network errors when a user's device is offline)
 
-## Approach
+### Approach
 
-In general the Chrome Platform Analytics library follows the model established by well known Google Analytics tracking libraries:
+The Chrome Platform Analytics library generally follows the model established by well-known Google Analytics (GA) tracking libraries, including:
 
-* [GA analytics.js library](https://developers.google.com/analytics/devguides/collection/analyticsjs/)
-* [GA ga.js library ](https://developers.google.com/analytics/devguides/collection/gajs/)
+* the [analytics.js](https://developers.google.com/analytics/devguides/collection/analyticsjs/) library,
+* the [ga.js](https://developers.google.com/analytics/devguides/collection/gajs/) library,
 * and to a lesser extent the [GA Android SDK](https://developers.google.com/analytics/devguides/collection/android/v2/).
 
-Many of the  features you're familiar with in those libraries are available in this library. CPA also provides some methods for specific types of hits, such as "event" and "appView". Whenever possible we recommend you use these logical API methods as they provide input validation, and promote improved readability in your code.
+Many of the  features you're familiar with in the above libraries are available in the CPA library. The CPA library also provides methods for specific types of hits, such as "event" and "appView". Whenever possible we recommend you use these logical API methods, as they provide input validation and promote improved readability in your code.
 
-## Requirements
+## Prerequisites
 
-* Users of this library must adhere to the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy). Notably you must permit your users to opt-out of analytics tracking.
-* A Google Analytics ["App" tracking property](https://support.google.com/analytics/answer/2614741?)
-* Knowledge of [how to use Google Analytics]( https://developers.google.com/analytics/devguides/collection/protocol/v1/).
+Before you use the Chrome Platform Analytics library, you should:
 
-## API Documentation
+* know [how to use Google Analytics]( https://developers.google.com/analytics/devguides/collection/protocol/v1/);
+* be familiar with the [Google Analytics Policies](https://developers.google.com/analytics/devguides/collection/protocol/policy) (you must adhere to these plolicies; most notably you must permit your users to opt out of analytics tracking); and
+* get a Google Analytics ["App" tracking property](https://support.google.com/analytics/answer/2614741?).
+
+## API Reference Documentation
 
 * (namespace) [`analytics`](http://googlechrome.github.io/chrome-platform-analytics/namespace_analytics.html) - How you access `analytics.GoogleAnalytics`. Start here.
 * [`analytics.GoogleAnalytics`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_GoogleAnalytics.html) - How you access `analytics.Tracker` and `analytics.Config`.
 * [`analytics.Tracker`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Tracker.html) - How you send hits to Google Analytics.
 * [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html) - How you inspect and manipulate the runtime configuration.
 
-## Examples
+## How-To
+
+### Configure your app
+
+The library needs permission to communicate with Google Analytics. This permission must be listed in your Chrome App's Manifest file. The `storage` permission is also required because user-specific settings are stored using Chrome's storage API.
+
+    "permissions": [
+      "https://www.google-analytics.com/",
+      "storage"
+    ],
+
+If you are using the [Closure tools](https://developers.google.com/closure/), compile the Analytics code into your app the same way you compile in the Closure library or any other third-party Closure-style libraries. Otherwise, include `google-analytics-bundle.js` in your app:
+
+    <script src="google-analytics-bundle.js"></script>
 
 ### Initialize service objects
 
@@ -59,7 +82,7 @@ Track user actions using an [Event](https://support.google.com/analytics/answer/
 
 ### Add privacy support (aka "opt-out")
 
-In order to use Google Analytics (and therefore this library) you *must* allow the user to opt-out of tracking. This can be done using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method will disable reporting of information to Google Analytics. This will be persisted across app sessions.
+In order to use Google Analytics (and therefore the CPA library) you *must* allow users to opt out of tracking. This can be done using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method disables reporting of information to Google Analytics. This setting is  persisted across app sessions.
 
     service.getConfig().addCallback(
         function(config) {
@@ -71,16 +94,3 @@ In order to use Google Analytics (and therefore this library) you *must* allow t
         });
 
 See [[Respecting-User-Privacy]] for more information on this topic.
-
-### Configuring your app
-
-The library needs permission to communicate with Google Analytics. This permission must be listed in your Chrome App's Manifest file. The `storage` permission is also required because user-specific settings are stored using Chrome's storage API.
-
-    "permissions": [
-      "https://www.google-analytics.com/",
-      "storage"
-    ],
-
-If you are using the [Closure tools](https://developers.google.com/closure/), compile the Analytics code into your app the same way you compile in the Closure library or any other third-party Closure-style libraries. If not, include `google-analytics-bundle.js` in your app:
-
-    <script src="google-analytics-bundle.js"></script>
