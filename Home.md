@@ -1,18 +1,16 @@
 Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use [Google Analytics](http://www.google.com/analytics/index.html) to measure user interactions in Chrome [Platform&nbsp;Apps](http://developer.chrome.com/apps/) and [Extensions](http://developer.chrome.com/extensions/).
 
-[Overview](wiki#overview)
-
 * [Overview](wiki#overview)
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#features">Features</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#approach">Approach</a>
-* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#prerequisites">Prerequisites</a>
-* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#api-reference-documentation">API Reference</a>
-* <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#how-to">How-To</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#configure-your-app">Configure your app</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#initialize-service-objects">Initialize service objects</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-app-view-changes">Track app view changes</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#track-events">Track events</a>
-  * <a href="https://github.com/GoogleChrome/chrome-platform-analytics/wiki#add-privacy-support-aka-opt-out">Add privacy support (aka "opt-out")</a>
+  * [Features](wiki#features)
+  * [Approach](wiki#approach)
+* [Prerequisites](wiki#prerequisites)
+* [API Reference](wiki#api-reference-documentation)
+* [How-To](wiki#how-to)
+  * [Configure your app](wiki#configure-your-app)
+  * [Initialize service objects](wiki#initialize-service-objects)
+  * [Track app view changes](wiki#track-app-view-changes)
+  * [Track events](wiki#track-events)
+  * [Add privacy support (aka "opt-out")](wiki#add-privacy-support-aka-opt-out)
 
 ## Overview
 
