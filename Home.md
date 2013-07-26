@@ -109,4 +109,4 @@ In order to use Google Analytics (and therefore the CPA library) you *must* give
           // behavior automatically.
         });
 
-See [Respecting User Privacy](Respecting-User-Privacy) for more information on this topic.
+See [Respecting User Privacy](wiki/Respecting-User-Privacy) for more information on this topic.
