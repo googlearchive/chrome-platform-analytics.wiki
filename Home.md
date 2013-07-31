@@ -75,7 +75,7 @@ Before you use the Chrome Platform Analytics library, you should:
 
 ### Initialize service objects
 
-    // If you are using the closure compiler:
+    // If you are using the Closure compiler:
     goog.require('analytics.getService');
 
     // You'll usually only ever have to create one service instance.
