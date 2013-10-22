@@ -1,6 +1,6 @@
 ## Inject Dependencies
 
-Provided that your code injects a tracker instance where it is needed (as opposed to cooking one up directly in your code) you can inject a tracker object configured to support different testing goals.
+Provided that you inject a tracker instance where it is needed (as opposed to cooking one up directly in your code) you can supply a tracker object specially configured to support different testing goals.
 
 ```
 # Use the same tracker implementation used by the library at runtime.
