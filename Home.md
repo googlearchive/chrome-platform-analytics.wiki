@@ -102,6 +102,7 @@ Track user actions using an [Event](https://support.google.com/analytics/answer/
 In order to use Google Analytics (and therefore the CPA library) you *must* give users notice about analytics tracking and give them the option to opt out of tracking. A user can be opted out of tracking using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method disables reporting of information to Google Analytics. This setting is persisted across app sessions.
 
     service.getConfig().addCallback(
+        /** @param {!analytics.Config} config */
         function(config) {
           var permitted = myApp.askUser('Allow anonymous usage tracking?');
           config.setTrackingPermitted(permitted);
