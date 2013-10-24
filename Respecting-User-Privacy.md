@@ -15,6 +15,7 @@ Notes:
     Example:
 
         service.getConfig().addCallback(
+            /** @param {!analytics.Config} config */
             function(config) {
               var permitted = myApp.askUser('Allow anonymous usage tracking?');
               config.setTrackingPermitted(permitted);
