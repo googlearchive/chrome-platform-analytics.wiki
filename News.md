@@ -1,4 +1,4 @@
-## ca2
+## Version ca2 released
 
 We've release the 'ca2' version of the library. This release include the following:
 
