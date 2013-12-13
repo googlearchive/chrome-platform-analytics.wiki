@@ -1,3 +1,10 @@
+## Version ca2(.1) released
+
+We've release the 'ca2'(.1) version of the library. This release include the following:
+
+* The JS bundle available for use by non-closure projects has been shrunk by about 12%.
+* Adds missing session control symbols to the vanilla js bundle.
+
 ## Version ca2 released
 
 We've release the 'ca2' version of the library. This release include the following:
