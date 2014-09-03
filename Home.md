@@ -98,6 +98,19 @@ Track user actions using an [Event](https://support.google.com/analytics/answer/
 
     tracker.sendEvent('Flavor', 'Choose', 'Chocolate');
 
+### Custom dimensions & metrics
+
+If you've used custom [dimensions & metrics](https://developers.google.com/analytics/devguides/collection/analyticsjs/custom-dims-mets) before you know how valuable they can be. But `tracker.sendEvent` doesn't let you include them when sending an event. To work around this you can compose the event `Object` yourself and send it using `tracker.sendEvent`, but there's a better way: `analytics.EventBuilder`
+
+    var FLAVOR_PICKED = analytics.EventBuilder.builder()
+        .category('Flavor')
+        .action('Choose')
+        .dimension(12, 'Custard Based');
+
+    // elsewhere...
+
+    tracker.sendEvent(FLAVOR_PICKED.label('Chocolate'));
+
 ### Add privacy support (aka "opt-out")
 
 In order to use Google Analytics (and therefore the CPA library) you *must* give users notice about analytics tracking and give them the option to opt out of tracking. A user can be opted out of tracking using the `setTrackingPermitted(boolean)` method on the `analytics.Config` object. Passing false to this method disables reporting of information to Google Analytics. This setting is persisted across app sessions.
