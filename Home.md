@@ -56,6 +56,7 @@ Before you use the Chrome Platform Analytics library, you should:
 * [`analytics.GoogleAnalytics`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_GoogleAnalytics.html) - How you access `analytics.Tracker` and `analytics.Config`.
 * [`analytics.Tracker`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Tracker.html) - How you send hits to Google Analytics.
 * [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html) - How you inspect and manipulate the runtime configuration.
+* [`analytics.EventBuilder`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_EventBuilder.html) - An EventBuilder that has the fun-usual property of being immutable...so you can share instaces. Useful if you want to define events in a central location.
 
 ## How-To
 
