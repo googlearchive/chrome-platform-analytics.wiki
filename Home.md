@@ -109,7 +109,7 @@ If you've used custom [dimensions & metrics](https://developers.google.com/analy
 
     // elsewhere...
 
-    tracker.sendEvent(FLAVOR_PICKED.label('Chocolate'));
+    tracker.send(FLAVOR_PICKED.label('Chocolate'));
 
 ### Add privacy support (aka "opt-out")
 
