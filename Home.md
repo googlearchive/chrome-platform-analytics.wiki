@@ -100,7 +100,7 @@ Track user actions using an [Event](https://support.google.com/analytics/answer/
 
 ### Custom dimensions & metrics
 
-If you've used [custom dimensions & metrics](https://developers.google.com/analytics/devguides/collection/analyticsjs/custom-dims-mets) before you know how valuable they can be. But `tracker.sendEvent` doesn't let you include them when sending an event. To work around this you can compose the event `Object` yourself and send it using `tracker.sendEvent`, but there's a better way: `analytics.EventBuilder`
+If you've used [custom dimensions & metrics](https://developers.google.com/analytics/devguides/collection/analyticsjs/custom-dims-mets) before you know how valuable they can be. But `tracker.sendEvent` doesn't let you include them when sending an event. To work around this you can compose the event `Object` yourself and send it using `tracker.send`, but there's a better way: `analytics.EventBuilder`
 
     var FLAVOR_PICKED = analytics.EventBuilder.builder()
         .category('Flavor')
