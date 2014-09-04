@@ -108,7 +108,6 @@ If you've used [custom dimensions & metrics](https://developers.google.com/analy
         .dimension(12, 'Custard Based');
 
     // elsewhere...
-
     tracker.send(FLAVOR_PICKED.label('Chocolate'));
 
 ### Add privacy support (aka "opt-out")
