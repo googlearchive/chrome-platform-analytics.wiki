@@ -11,6 +11,7 @@ Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use
   * [Track app view changes](#track-app-view-changes)
   * [Track events](#track-events)
   * [Add privacy support (aka "opt-out")](#add-privacy-support-aka-opt-out)
+  * [Track events that leave the page/window](#track-events-that-leave-the-pagewindow)
 * [Examples](#examples)
 
 ## Overview
@@ -125,6 +126,16 @@ In order to use Google Analytics (and therefore the CPA library) you *must* give
         });
 
 See [Respecting User Privacy](wiki/Respecting-User-Privacy) for more information on this topic.
+
+### Track events that leave the page/window
+
+Sometimes you want to track a click on a URL that leaves your extension/app, or an event that closes the window. Since events are sent asynchronously, the page may change/close before the event is sent. The event may be sent during your tests, but there's no guarantee. This is particularly important for the popup window of [browser actions](https://developer.chrome.com/extensions/browserAction), which you typically close after a user action. In these cases you can use event callbacks:
+
+    tracker.send(allDoneNowHit).addCallback(function() {
+      this.closeMe();
+    }.bind(this));
+
+Another approach is to delegate event sending to the [background page](https://developer.chrome.com/extensions/background_pages), which will run for as long as needed.
 
 ## Examples
 
