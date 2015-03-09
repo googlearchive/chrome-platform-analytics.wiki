@@ -85,7 +85,7 @@ Before you use the Chrome Platform Analytics library, you should:
 
     // You can create as many trackers as you want. Each tracker has its own state
     // independent of other tracker instances.
-    var tracker = service.getTracker('UA-XXXXX-X');  // Supply your GA Tracking ID.
+    var tracker = service.getTracker('UA-XXXXX-XX');  // Supply your GA Tracking ID.
 
 ### Track app view changes
 
@@ -110,6 +110,18 @@ If you've used [custom dimensions & metrics](https://developers.google.com/analy
 
     // elsewhere...
     tracker.send(FLAVOR_PICKED.label('Chocolate'));
+
+Please note that individual `analytics.EventBuilder` instances are **immutable**. This is intended to support the centralized definition and reuse of `EventBuilder` objects. One notable "gotcha" with this pattern is that you can't use an instance like a collector. This won't work:
+
+    # NOT SUPPORTED
+    var event = analytics.EventBuilder.builder();
+    event.category('Flavor');
+    event.action('Choose');
+    
+    // elsewhere...
+    tracker.send(even);
+
+Nope. `event` will be empty.
 
 ### Add privacy support (aka "opt-out")
 
