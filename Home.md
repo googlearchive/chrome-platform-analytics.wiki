@@ -119,7 +119,7 @@ Please note that individual `analytics.EventBuilder` instances are **immutable**
     event.action('Choose');
     
     // elsewhere...
-    tracker.send(even);
+    tracker.send(event);
 
 Nope. `event` will be empty.
 
