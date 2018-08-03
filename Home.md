@@ -50,14 +50,14 @@ Before you use the Chrome Platform Analytics library, you should:
 
 **Namespace**
 
-* [`analytics`](http://googlechrome.github.io/chrome-platform-analytics/namespace_analytics.html) - How you access `analytics.GoogleAnalytics`. Start here.
+* [`analytics`](http://googlearchive.github.io/chrome-platform-analytics/namespace_analytics.html) - How you access `analytics.GoogleAnalytics`. Start here.
 
 **Classes**
 
-* [`analytics.GoogleAnalytics`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_GoogleAnalytics.html) - How you access `analytics.Tracker` and `analytics.Config`.
-* [`analytics.Tracker`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Tracker.html) - How you send hits to Google Analytics.
-* [`analytics.Config`](http://googlechrome.github.io/chrome-platform-analytics/interface_analytics_Config.html) - How you inspect and manipulate the runtime configuration.
-* [`analytics.EventBuilder`](http://googlechrome.github.io/chrome-platform-analytics/class_analytics_EventBuilder.html) - An EventBuilder that has the fun-usual property of being immutable...so you can share instaces. Useful if you want to define events in a central location.
+* [`analytics.GoogleAnalytics`](http://googlearchive.github.io/chrome-platform-analytics/interface_analytics_GoogleAnalytics.html) - How you access `analytics.Tracker` and `analytics.Config`.
+* [`analytics.Tracker`](http://googlearchive.github.io/chrome-platform-analytics/interface_analytics_Tracker.html) - How you send hits to Google Analytics.
+* [`analytics.Config`](http://googlearchive.github.io/chrome-platform-analytics/interface_analytics_Config.html) - How you inspect and manipulate the runtime configuration.
+* [`analytics.EventBuilder`](http://googlearchive.github.io/chrome-platform-analytics/class_analytics_EventBuilder.html) - An EventBuilder that has the fun-usual property of being immutable...so you can share instaces. Useful if you want to define events in a central location.
 
 ## How-To
 
@@ -151,4 +151,4 @@ Another approach is to delegate event sending to the [background page](https://d
 
 ## Examples
 
-For an illustration of how to use the Chrome Platform Analytics library to measure user interactions, see the [example applications](/GoogleChrome/chrome-platform-analytics/tree/master/src/example).
+For an illustration of how to use the Chrome Platform Analytics library to measure user interactions, see the [example applications](/GoogleArchive/chrome-platform-analytics/tree/master/src/example).
