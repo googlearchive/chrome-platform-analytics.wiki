@@ -2,6 +2,7 @@ Chrome Platform Analytics (CPA) is a JavaScript library that lets developers use
 
 * [Overview](#overview)
   * [Features](#features)
+  * [Setup Analytics](#Setup-Analytics)
   * [Approach](#approach)
 * [Prerequisites](#prerequisites)
 * [API Reference](#api-reference)
@@ -27,6 +28,9 @@ The Chrome Platform Analytics (CPA) library:
 * provides support for both Closure-based and traditional JavaScript projects;
 * makes it easy to build privacy-friendly apps by providing library-level support for user opt-out; and
 * works when user devices are offline (the library is network-aware and does not cause errors when the network is unavailable).
+
+### Setup-Analytics
+Refer to [Setup using the older Google Analytics Services SDKs](https://support.google.com/analytics/answer/2587086?hl=en)
 
 ### Approach
 
